@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity 0.8.24; // Stating version of solidity compiler to be used
+pragma solidity ^0.8.18; // Stating version of solidity compiler to be used
 
 // pragma solidity ^0.8.18; // Stating at least this version to be used
 // pragma solidity >=0.8.18 <0.9.0 // Range of version
@@ -31,7 +31,6 @@ contract SimpleStorage {
 
     function store(uint256 _favoriteNumber) public {
         myFavoriteNumber = _favoriteNumber;
-        myFavoriteNumber += 1;
     }
 
     function addPersonToList(uint256 _favoriteNumber, string memory _name)
